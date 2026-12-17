@@ -1,0 +1,141 @@
+{
+ "firma": "Agrarbetriebe Luhmann",
+ "firma_genitiv": "der Agrarbetriebe Luhmann",
+ "stelle": "Landwirtschaftlicher Mitarbeiter (m/w/d)",
+ "ort": "Melkof (19260) oder Dahlenburg (21368)",
+ "plz": "19260",
+ "branche": "landwirtschaft",
+ "stelle_id": 1545,
+ "farbe_primary": "#106C08",
+ "farbe_secondary": "#62E40A",
+ "region_badge": "Melkof (19260) oder Dahlenburg (21368)",
+ "benefit_top": "Wohn- & Jagdmöglichkeit vorhanden",
+ "benefits": [
+  "Unbefristeter Arbeitsvertrag in Vollzeit",
+  "Sicherer Arbeitsplatz in einem familiengeführten Unternehmen",
+  "Leistungsgerechte Vergütung",
+  "Moderne Landmaschinen und technische Anlagen",
+  "Wohn- und Jagdmöglichkeiten vorhanden",
+  "Firmenhandy",
+  "Flache Hierarchien & freundliches Arbeitsklima",
+  "Eigenständiges Arbeiten mit Verantwortung",
+  "Abwechslungsreiche, vielseitige Tätigkeit"
+ ],
+ "aufgaben": [
+  "Du bewirtschaftest die Ackerflächen, von der Aussaat bis zur Ernte",
+  "Du führst Düngungs- und Pflanzenschutzmaßnahmen durch",
+  "Du bedienst moderne Landmaschinen, u. a. Raupe, Kartoffelroder, Mähdrescher und Pflanzenschutzspritze",
+  "Du pflegst, wartest und hältst landwirtschaftliche Maschinen und Geräte instand"
+ ],
+ "anforderung": "Du hast eine abgeschlossene Berufsausbildung oder eine vergleichbare Qualifikation im Bereich Landwirtschaft und Erfahrung im Umgang mit landwirtschaftlicher Technik. Du hast den Führerschein Klasse T (weitere Klassen sind herzlich willkommen) und den Sachkundenachweis Pflanzenschutz. Du arbeitest selbstständig und verantwortungsbewusst und bist einsatzbereit, teamfähig, flexibel und belastbar. Auch junge Nachwuchskräfte mit Entwicklungspotenzial sind willkommen.",
+ "fachrichtungen_frage": "Was ist dein beruflicher Hintergrund?",
+ "fachrichtungen": [
+  {
+   "label": "Landwirt / Landwirtschaft",
+   "icon": "🌾",
+   "qualifikationen": [
+    {
+     "label": "Ausbildung abgeschlossen",
+     "icon": "🎓"
+    },
+    {
+     "label": "Nachwuchskraft / Berufseinstieg",
+     "icon": "🌱"
+    },
+    {
+     "label": "Erfahren ohne Abschluss",
+     "icon": "💪"
+    }
+   ]
+  },
+  {
+   "label": "Landmaschinen / Landtechnik",
+   "icon": "🚜",
+   "qualifikationen": [
+    {
+     "label": "Ausbildung abgeschlossen",
+     "icon": "🎓"
+    },
+    {
+     "label": "Mehrjährige Praxis ohne Ausbildung",
+     "icon": "💪"
+    },
+    {
+     "label": "Noch in Ausbildung",
+     "icon": "📘"
+    }
+   ]
+  },
+  {
+   "label": "Anderer Bereich",
+   "icon": "🔄",
+   "qualifikationen": [
+    {
+     "label": "Ausbildung in anderem Beruf",
+     "icon": "📘"
+    },
+    {
+     "label": "Erfahren ohne Ausbildung",
+     "icon": "💪"
+    },
+    {
+     "label": "Noch keine Berufserfahrung",
+     "icon": "🎒"
+    }
+   ]
+  }
+ ],
+ "fuehrerschein_optionen": [
+  {
+   "label": "Ja, Klasse T",
+   "icon": "🚜"
+  },
+  {
+   "label": "Ja, T und weitere Klassen",
+   "icon": "🚛"
+  },
+  {
+   "label": "Nur Klasse B",
+   "icon": "🚗"
+  },
+  {
+   "label": "Nein",
+   "icon": "❌"
+  }
+ ],
+ "ueber": {
+  "fakten": [
+   {
+    "zahl": "2.700 ha",
+    "label": "Ackerfläche"
+   },
+   {
+    "zahl": "400",
+    "label": "Milchkühe"
+   },
+   {
+    "zahl": "60",
+    "label": "Mitarbeiter"
+   }
+  ],
+  "text": "Die Agrarbetriebe Luhmann sind ein familiengeführtes Unternehmen mit zwei Standorten in Melkof und Dahlenburg, die eng zusammenarbeiten. Zusammen bewirtschaften die beiden Betriebe 2.700 ha mit modernen landwirtschaftlichen Maschinen und technischen Anlagen: intensiver konventioneller Ackerbau mit Raps, Getreide, Mais, Kartoffeln und Zuckerrüben. In Melkof stehen außerdem 400 Milchkühe, betreut von einem Milchviehanlagenleiter und seinem Team."
+ },
+ "kunde_tab": "150 Agrarbetriebe Luhmann",
+ "quelle": "https://agrar-luhmann.green-careers.de",
+ "logo": "logo.png",
+ "hero_bild": "img/portal/lp-hero-maehdrescher.jpg",
+ "bilder": [
+  "img/portal/lp-01-team.jpg",
+  "img/portal/lp-02-maehdrescher-kabine.jpg",
+  "img/portal/lp-03-kartoffeln.jpg",
+  "img/portal/lp-04-raupe.jpg",
+  "img/portal/lp-05-kartoffelernte.jpg",
+  "img/portal/lp-06-kartoffelfeld.jpg",
+  "img/portal/lp-07-getreideernte.jpg",
+  "img/portal/lp-08-luftbild.jpg"
+ ],
+ "meta_geo": [
+  "19260 Melkof",
+  "21368 Dahlenburg"
+ ]
+}
